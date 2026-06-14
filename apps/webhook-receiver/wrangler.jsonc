@@ -1,0 +1,36 @@
+{
+  "name": "webhook-receiver",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-04-05",
+  "account_id": "21c009be8de76118e559e13c6ecbcfbc",
+  "observability": {
+    "enabled": true
+  },
+  "workflows": [
+    {
+      "name": "code-review",
+      "binding": "CODE_REVIEW_WORKFLOW",
+      "class_name": "CodeReviewWorkflow",
+      "script_name": "review-pipeline"
+    }
+  ],
+  "kv_namespaces": [
+    {
+      "binding": "REVIEW_KV",
+      "id": "a38708c5e90e4c3f817a0026dbdce429"
+    }
+  ],
+  // App ID + webhook secret in Secrets Store; private key via `wrangler secret put`
+  "secrets_store_secrets": [
+    {
+      "binding": "GITHUB_APP_ID",
+      "store_id": "708a4e4d2a1e496eae7bf5222b87676b",
+      "secret_name": "github-app-id"
+    },
+    {
+      "binding": "GITHUB_WEBHOOK_SECRET",
+      "store_id": "708a4e4d2a1e496eae7bf5222b87676b",
+      "secret_name": "github-webhook-secret"
+    }
+  ]
+}
