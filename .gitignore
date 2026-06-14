@@ -1,0 +1,16 @@
+node_modules/
+.wrangler/
+dist/
+coverage/
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+
+*.log
+*.tmp
+*.swp
+.DS_Store
