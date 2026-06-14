@@ -1,0 +1,9 @@
+{
+  "name": "validate-models",
+  "main": "worker.ts",
+  "compatibility_date": "2024-04-05",
+  "account_id": "21c009be8de76118e559e13c6ecbcfbc",
+  "ai": {
+    "binding": "AI"
+  }
+}
